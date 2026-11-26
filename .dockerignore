@@ -1,0 +1,60 @@
+# ----------------------------
+# Python
+# ----------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ----------------------------
+# Virtual environments
+# ----------------------------
+venv/
+.env/
+worker/
+
+# ----------------------------
+# Environment files
+# ----------------------------
+.env
+.env.*
+
+# ----------------------------
+# Git
+# ----------------------------
+.git
+.gitignore
+
+# ----------------------------
+# Logs
+# ----------------------------
+*.log
+
+# ----------------------------
+# OS files
+# ----------------------------
+.DS_Store
+Thumbs.db
+
+# ----------------------------
+# 🔥 VERY IMPORTANT (BIGGEST SIZE SAVER)
+# ----------------------------
+.cache/
+.cache/huggingface/
+.cache/torch/
+.cache/pip/
+
+# HuggingFace / Transformers
+huggingface/
+transformers/
+
+# Torch cache
+torch/
+
+# Temp files
+tmp/
+temp/
+
+# Local model directories (if any)
+models/
+checkpoints/

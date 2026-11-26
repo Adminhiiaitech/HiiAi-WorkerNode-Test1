@@ -1,0 +1,50 @@
+# Environment files
+.env
+.env.*
+!.env.example
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+my_project_env/
+*.egg-info/
+dist/
+build/
+# Node
+node_modules/
+dist/
+.DS_Store
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+# Database
+*.db
+*.sqlite
+# Cloud SQL Proxy
+cloud-sql-proxy.exe
+cloud-sql-proxy
+
+# Build artifacts
+client/dist/
+
+# Logs
+*.log
+
+GCP_Deployment.txt
+
+collect_files.py
+output.txt
+
+
+supabase/.temp/
+supabase/.branches/
+supabase/.profiles/
+supabase/backups/
+supabase/functions/.env
+supabase/functions/.env.*
+!supabase/functions/.env.example

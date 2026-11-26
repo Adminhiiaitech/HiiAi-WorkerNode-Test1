@@ -1,0 +1,36 @@
+# Web server
+fastapi
+uvicorn
+
+# HTTP client (LLM calls)
+httpx
+
+# GCP
+# google-cloud-storage
+# google-auth
+# aiomysql
+
+# ML / AI pipeline
+# torch
+# transformers
+# nltk
+numpy
+
+# Document parsing
+PyPDF2
+python-docx
+
+# Database (async)
+sqlalchemy
+# pymysql
+# cloud-sql-python-connector[pymysql]
+# Utils
+python-dotenv
+pydantic
+
+supabase
+psycopg[binary]>=3.2
+
+langfuse
+
+google-genai==3.0.0
